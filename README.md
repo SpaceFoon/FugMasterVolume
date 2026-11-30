@@ -7,7 +7,7 @@ Set a developer-defined starting volume and give players a saved master-volume s
 | **Version** | 1.0.0 |
 | **Engines** | RPG Maker MV 1.5+ and MZ |
 | **Plugin file** | `FugsMasterVolume.js` |
-| **License** | GNU GPL-3.0 ([LICENSE](LICENSE)) |
+| **License** | MIT ([LICENSE](LICENSE)) |
 
 ## Download
 
@@ -44,4 +44,4 @@ This plugin is open source. If it saves you time, you can support ongoing work t
 
 ## License
 
-GNU GPL-3.0. Commercial and non-commercial use are permitted under the license terms; see [LICENSE](LICENSE) for redistribution and modification conditions.
+MIT. See [LICENSE](LICENSE).

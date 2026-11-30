@@ -41,7 +41,7 @@
  * Terms of Use
  * ============================================================================
  *
- * See the repository LICENSE for GNU GPL-3.0 terms governing use, modification, and redistribution.
+ * MIT License. Copyright (c) 2026 SpaceFoon. See the repository LICENSE.
  *
  * ============================================================================
  *
