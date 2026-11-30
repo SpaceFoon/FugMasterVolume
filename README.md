@@ -38,6 +38,10 @@ Set a developer-defined starting volume and give players a saved master-volume s
 - For OcRams audio mods, load this plugin before those mods.
 - Other plugins that replace the Options menu may require a different plugin order.
 
+## Support development
+
+This plugin is open source. If it saves you time, you can support ongoing work through [GitHub Sponsors](https://github.com/sponsors/SpaceFoon).
+
 ## License
 
 GNU GPL-3.0. Commercial and non-commercial use are permitted under the license terms; see [LICENSE](LICENSE) for redistribution and modification conditions.
