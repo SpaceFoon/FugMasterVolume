@@ -42,6 +42,10 @@ Set a developer-defined starting volume and give players a saved master-volume s
 
 This plugin is open source. If it saves you time, you can support ongoing work through [GitHub Sponsors](https://github.com/sponsors/SpaceFoon).
 
+One-time and monthly support also works through [Ko-fi](https://ko-fi.com/spacefoon).
+
+Monthly members can also join on [Patreon](https://www.patreon.com/SpaceFoon) to vote on upcoming plugin work and get early builds, depending on tier.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
